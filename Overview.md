@@ -12,9 +12,7 @@ So I thought maybe I can give it a shot! and I wrote the LiteArch Trafik, a very
 It's very simple that I was able to write most of it in 3 weeks.
 Yet, it's so powerful and fun to see your system services forming alive network appealing graph.
 
-<div align="center">
 [![Demo](http://img.youtube.com/vi/mCKI4m1b-js/0.jpg)](https://www.youtube.com/watch?v=mCKI4m1b-js)
-</div>
 
 
 # Design Goals
