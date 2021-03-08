@@ -12,9 +12,8 @@ So I thought maybe I can give it a shot! and I wrote the LiteArch Trafik, a very
 It's very simple that I was able to write most of it in 3 weeks.
 Yet, it's so powerful and fun to see your system services forming alive network appealing graph.
 
-x-special/nautilus-clipboard
-copy
-file:///home/maher/Desktop/LiteArch-Trafik-Demo.mp4
+https://www.dropbox.com/s/h0z99g1qehh44hs/LiteArch-Trafik-Demo.mp4?dl=0
+
 
 # Design Goals
 
