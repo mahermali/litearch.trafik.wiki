@@ -27,4 +27,4 @@ With the LAB you will get:
 
 # LAB verification
 After following the previous steps, running mulitpass list should display something similar to:
-![](https://www.dropbox.com/s/k4tkjr6gvxuq380/Screenshot%20from%202021-03-08%2020-52-44.png?dl=0)
+![](https://ucdddc98426b2d6c69e008dba17a.previews.dropboxusercontent.com/p/thumb/ABH8SB5yADCuGvl06E8Xtng_gbYirHfiLTEx-UWo1y_OwmEUUizeAXcV15AV4qjIPf-w5ku-r0MBtWdeR5hkiNDfSymSfHJabv5llpiGkcLMiV2QrWrm-1Ot3YlJq4KG1LmcX6OIZTDjCWjz3E0IWQRpKXpym-H-PjwSxFUUpUqiDOCWh6hD9sihajQ0pk0yeLs3r1vG6skQn21WeIpIQ2Go_U2aP9Xw-7VjW3Ebx7HnJFCxCbylJT9s84uP6aI3ht3IrEipXv2fHbN64xVB98YNcU371gjkdXwc8Ia5UOEyejKRfQnMsHqKcQZt0zcxMRj3q0wB2Cm9JvhQq5a38zSvKTZ1nZeWoriolFro78G6JHIwt14aZvQZF-JVG8J3dO5_cCbwVPlPcrQ5qHLpqUiR/p.png?fv_content=true&size_mode=5)
