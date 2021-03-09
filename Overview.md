@@ -16,5 +16,8 @@ Yet, it's so powerful and fun to see your system services forming alive network 
 
 
 # Design Goals
-
-# 
+LA Trafik should is designed with the following guidelines in mind:
+1. Needs to leverage Nomad, Consul powerful APIs
+2. Will support only Linux-Based Servers (It's been tested on Ubuntu Focal and Redhat Enterprise)
+3. Should be configurable as much as possible
+4. UI needs to be intuitive and self-explanatory 
