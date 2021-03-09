@@ -1,5 +1,9 @@
 I have a custer how to install Trafik?
 
+# Step 0: Convention
+LA Trafik requires some conventions in place, Nomad Task needs to match the service name registration in consul
+The reason is the way consolidation logic works between docker metadata and consul catalog API.
+
 # Step 1: Verify raw_exec is enabled on clients
 Before installing **LA Trafik** in existing cluster make sure the nodes (clients) have the **raw_exec** enabled.
 This is a must to run sampler.sh which will take samples of the container traffic.
