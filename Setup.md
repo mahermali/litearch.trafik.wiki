@@ -103,3 +103,13 @@ Configuration__ConnectionString="redis.service.consul"
       }
 
 ```
+# Step7: Portal and API prefixes
+
+
+# Step8: Deploy
+After finishing the previous steps you have now four ready-to-deploy nomad jobs.
+They are:
+1. collector.nomad
+2. api.nomad
+3. portal.nomad
+4. consolidator.nomad
