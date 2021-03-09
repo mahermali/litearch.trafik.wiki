@@ -46,3 +46,54 @@ If you have pushed the latest images to local repositories, the new change needs
 [https://github.com/mahermali/litearch.lab/blob/main/jobs/litearch/trafik/api.nomad](https://github.com/mahermali/litearch.lab/blob/main/jobs/litearch/trafik/api.nomad)
 
 [https://github.com/mahermali/litearch.lab/blob/main/jobs/litearch/trafik/portal.nomad](https://github.com/mahermali/litearch.lab/blob/main/jobs/litearch/trafik/portal.nomad)
+
+# Step4: 50777
+LiteArch will use static port mapping for the collector job, the reserved port is: 50777 and it should be available on every node in your cluster.
+
+# Step5: Redis
+LA Trafik uses redis database as a backend storage, where all the keys starts with **__LA__**
+If you ran LiteArch LAB you can notice there is a job to install redis server in the cluster.
+
+# Step6: Configure Environment variables
+
+Environment variables are redis and consul service which might be different according to you chosen domain which might be different from the default domain (**consul**)
+If you are using ACL enabled consul cluster you will need a valid ACL Token as well.
+
+## Collector
+```
+template {
+        env=true
+        destination="secrets/file.env"
+        data= <<EOH
+Environment=Development
+**Configuration__ConnectionString**="redis.service.consul"
+Configuration__Port="50777"
+Configuration__ExpiresInSeconds="3"
+          EOH
+      }
+
+## Consolidator
+```
+template {
+        env=true
+        destination="secrets/file.env"
+        data= <<EOH
+Environment=Development
+**Configuration__ConnectionString**="redis.service.consul:6379"
+**Configuration__ConsulToken**=""
+**Configuration__ConsulUrl**="http://consul.service.consul:8500"
+          EOH
+      }
+```
+
+## API
+```
+template {
+        env=true
+        destination="secrets/file.env"
+        data= <<EOH
+Environment=Development
+**Configuration__ConnectionString**="redis.service.consul"
+        EOH
+      }
+```
