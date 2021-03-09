@@ -91,7 +91,7 @@ Configuration__ConsulUrl="http://consul.service.consul:8500"
 
 ## API
 
-```
+```hcl
 
 template {
         env=true
