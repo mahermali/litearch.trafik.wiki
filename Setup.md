@@ -98,7 +98,7 @@ template {
         destination="secrets/file.env"
         data= <<EOH
 Environment=Development
-Configuration__ConnectionString="redis.service.consul"
+**Configuration__ConnectionString**="redis.service.consul"
         EOH
       }
 
