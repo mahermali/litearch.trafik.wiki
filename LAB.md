@@ -5,8 +5,8 @@ The LAB can be coned from the following repository:
 [LiteArch.Labs](https://github.com/mahermali/litearch.lab)
 
 With the LAB you will get:
-1. install.sh: which will provision Nomad and Consul Cluster using Multipass Ubuntu Hypervisor (so make sure you run it on Ubuntu Machine), the script will provision some demo apps and redis server to be used as storage for traffic samples.
-2. links.sh: after the install script is complete, you can run the following script: ./links.sh to get the following links:
+1. **install.sh**: which will provision Nomad and Consul Cluster using Multipass Ubuntu Hypervisor (so make sure you run it on Ubuntu Machine), the script will provision some demo apps and redis server to be used as storage for traffic samples.
+2. **links.sh**: after the install script is complete, you can run the following script: ./links.sh to get the following links:
     * **Fabio**:
     * **Nomad UI**:
     * **Consul**: 
@@ -18,3 +18,9 @@ With the LAB you will get:
     * **consolidator.nomad**: is a batch job which will run by default every 3 minutes to consolidate redis collected data ad produce the topology
     * **portal.nomad**: Nomad job to deploy trafik portal and register it with Fabio
 
+# Running the LAB
+1. Clone the repository [LiteArch.Labs](https://github.com/mahermali/litearch.lab)
+2. Make sure multipass is installed: `mulitpass version`
+3. Run the installation script: ./install
+4. Wait until the script completes
+5. Run: ./links.sh to access the portal, nomad, consul, fabio and api links
