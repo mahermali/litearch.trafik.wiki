@@ -16,7 +16,7 @@ Now if you have corporate proxy or getting access to the github repository from 
 # Step3: LiteArch Containers location
 If you have on premise installation where there is no access to docker hub online registry or because of the new limitation of docker hub daily requests from unique IPs, you might have artifactory installed on local network.
 It's then advised to pull all LiteArch images, tag them with your local repositories and push them to artifactory:
-`
+``
 docker pull maherali/litearch-trafik-collector:latest
 docker pull maherali/litearch-trafik-consolidator:latest
 docker pull maherali/litearch-trafik-api:latest
@@ -33,4 +33,4 @@ docker login -u username -p password container.internal.artifactory:443
 docker push container.internal.artifactory:443/litearch-trafik-collector:latest
 docker push container.internal.artifactory:443/litearch-trafik-consolidator:latest
 docker push container.internal.artifactory:443/litearch-trafik-api:latest
-docker push container.internal.artifactory:443/litearch-trafik-portal:latest`
+docker push container.internal.artifactory:443/litearch-trafik-portal:latest``
