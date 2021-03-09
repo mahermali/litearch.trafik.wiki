@@ -1,8 +1,8 @@
 # Table of Content
-* [Overview][Overview]
-* [LAB][LAB]
-* [Setup][Setup]
-* [Architecture][Architecture]
+1. [Overview][Overview]
+2. [LAB][LAB]
+3. [Setup][Setup]
+4. [Architecture][Architecture]
 
 [Architecture]: https://github.com/mahermali/litearch.trafik/wiki/Architecture
 [Overview]: https://github.com/mahermali/litearch.trafik/wiki
