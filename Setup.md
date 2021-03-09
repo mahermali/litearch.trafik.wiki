@@ -66,7 +66,7 @@ template {
         destination="secrets/file.env"
         data= <<EOH
 Environment=Development
-**Configuration__ConnectionString**="redis.service.consul"
+Configuration__ConnectionString="redis.service.consul"
 Configuration__Port="50777"
 Configuration__ExpiresInSeconds="3"
           EOH
@@ -79,21 +79,22 @@ template {
         destination="secrets/file.env"
         data= <<EOH
 Environment=Development
-**Configuration__ConnectionString**="redis.service.consul:6379"
-**Configuration__ConsulToken**=""
-**Configuration__ConsulUrl**="http://consul.service.consul:8500"
+Configuration__ConnectionString**="redis.service.consul:6379"
+Configuration__ConsulToken=""
+Configuration__ConsulUrl="http://consul.service.consul:8500"
           EOH
       }
 ```
 
 ## API
-```
+
+```hcl
 template {
         env=true
         destination="secrets/file.env"
         data= <<EOH
 Environment=Development
-**Configuration__ConnectionString**="redis.service.consul"
+Configuration__ConnectionString="redis.service.consul"
         EOH
       }
 ```
