@@ -1,7 +1,7 @@
 # Table of Content
 * [Overview][Overview]
 * [LAB][LAB]
-* [Setup] [Setup]
+* [Setup][Setup]
 * [Architecture][Architecture]
 
 [Architecture]: https://github.com/mahermali/litearch.trafik/wiki/Architecture
