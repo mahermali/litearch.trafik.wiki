@@ -24,3 +24,7 @@ With the LAB you will get:
 3. Run the installation script: ./install
 4. Wait until the script completes
 5. Run: ./links.sh to access the portal, nomad, consul, fabio and api links
+
+# LAB verification
+After following the previous steps, running mulitpass list should display something similar to:
+![](https://www.dropbox.com/s/k4tkjr6gvxuq380/Screenshot%20from%202021-03-08%2020-52-44.png?dl=0)
