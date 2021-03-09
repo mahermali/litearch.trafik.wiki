@@ -71,9 +71,11 @@ Configuration__Port="50777"
 Configuration__ExpiresInSeconds="3"
           EOH
       }
+```
 
 ## Consolidator
 ```
+
 template {
         env=true
         destination="secrets/file.env"
@@ -84,11 +86,13 @@ Configuration__ConsulToken=""
 Configuration__ConsulUrl="http://consul.service.consul:8500"
           EOH
       }
+
 ```
 
 ## API
 
-```hcl
+```
+
 template {
         env=true
         destination="secrets/file.env"
@@ -97,4 +101,5 @@ Environment=Development
 Configuration__ConnectionString="redis.service.consul"
         EOH
       }
+
 ```
