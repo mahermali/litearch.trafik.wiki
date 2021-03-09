@@ -33,7 +33,7 @@ docker login -u username -p password container.internal.artifactory:443
 docker push container.internal.artifactory:443/litearch-trafik-collector:latest
 docker push container.internal.artifactory:443/litearch-trafik-consolidator:latest
 docker push container.internal.artifactory:443/litearch-trafik-api:latest
-docker push container.internal.artifactory:443/litearch-trafik-portal:latest```
+docker push container.internal.artifactory:443/litearch-trafik-portal:latest ```
 
 If you have pushed the latest images to local repositories, the new change needs to be reflected on LA Trafik nomad jobs deployed to your cluster, specifically the following files:
 
