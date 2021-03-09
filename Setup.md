@@ -104,7 +104,24 @@ Configuration__ConnectionString="redis.service.consul"
 
 ```
 # Step7: Portal and API prefixes
+The portal has wo environment variables to customize the deployment behind gateways for example: NGINX
+One variable would be the link to API endpoint
+The second variable would be the portal prefix
+These variables are set in the LAB by replacing the token #API with the api deployed to the LAB
 
+```hcl
+
+template {
+        env=true
+        destination="secrets/file.env"
+        data= <<EOH
+TRAFIK_API_URL="#API"
+TRAFIK_PORTAL_PREFIX="trafik-portal"
+        EOH
+      }
+
+
+```
 
 # Step8: Deploy
 After finishing the previous steps you have now four ready-to-deploy nomad jobs.
