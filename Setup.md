@@ -60,7 +60,7 @@ Environment variables are redis and consul service which might be different acco
 If you are using ACL enabled consul cluster you will need a valid ACL Token as well.
 
 ## Collector
-```
+```hcl
 template {
         env=true
         destination="secrets/file.env"
@@ -74,7 +74,7 @@ Configuration__ExpiresInSeconds="3"
 ```
 
 ## Consolidator
-```
+```hcl
 
 template {
         env=true
